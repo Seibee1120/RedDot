@@ -1,0 +1,22 @@
+{
+    "name": "RedDotFramework.Editor",
+    "rootNamespace": "RedDotFramework.Editor",
+    "references": [
+        "RedDotFramework.Runtime",
+        "RedDotFramework.Unity",
+        "RedDotFramework.Demo",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

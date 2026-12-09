@@ -1,0 +1,19 @@
+{
+    "name": "RedDotFramework.Demo",
+    "rootNamespace": "RedDotFramework.Demo",
+    "references": [
+        "RedDotFramework.Runtime",
+        "RedDotFramework.Unity",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
