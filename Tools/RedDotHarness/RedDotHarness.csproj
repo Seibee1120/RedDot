@@ -11,7 +11,7 @@
 
   <ItemGroup>
     <Compile Include="Program.cs" />
-    <Compile Include="../../Assets/RedDot/Runtime/Core/**/*.cs" />
+    <Compile Include="../../Assets/Runtime/Core/**/*.cs" />
   </ItemGroup>
 
 </Project>

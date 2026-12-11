@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/RedDot/Demo/RedDotDemo.unity
+    path: Assets/Demo/RedDotDemo.unity
     guid: b7f8e1c2d3a44f5e9a0b1c2d3e4f5061
   m_configObjects: {}
